@@ -1,4 +1,4 @@
-# puck-agent-skills
+# puck-orbit
 
 English | [台灣中文](README.zh-tw.md)
 
@@ -9,8 +9,8 @@ A Claude Code plugin marketplace for Puck Wang's agent skills.
 ## Usage
 
 ```text
-/plugin marketplace add puckwang/puck-agent-skills
-/plugin install diagram-first@puck-agent-skills
+/plugin marketplace add puckwang/puck-orbit
+/plugin install diagram-first@puck-orbit
 ```
 
 ## Plugins
