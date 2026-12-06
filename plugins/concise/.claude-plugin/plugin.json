@@ -1,0 +1,12 @@
+{
+  "name": "concise",
+  "version": "0.1.0",
+  "description": "寫得簡單扼要：結論先行、一句一事、刪贅字，但不刪條件、例外與風險",
+  "author": {
+    "name": "Puck Wang",
+    "url": "https://github.com/puckwang"
+  },
+  "repository": "https://github.com/puckwang/puck-orbit",
+  "license": "MIT",
+  "keywords": ["writing", "concise", "documentation"]
+}
