@@ -25,4 +25,4 @@ A plugin lives either in its own repository, tracking that repository's default 
 
 ## License
 
-[MIT](LICENSE)
+[Apache-2.0](LICENSE)

@@ -25,4 +25,4 @@ plugin 放在獨立的 repo 並跟著該 repo 的預設分支更新，或放在�
 
 ## 授權
 
-[MIT](LICENSE)
+[Apache-2.0](LICENSE)

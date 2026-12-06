@@ -7,6 +7,6 @@
     "url": "https://github.com/puckwang"
   },
   "repository": "https://github.com/puckwang/puck-orbit",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": ["writing", "concise", "documentation"]
 }
