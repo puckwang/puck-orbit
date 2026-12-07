@@ -24,6 +24,17 @@
       "source": "./plugins/concise",
       "license": "Apache-2.0",
       "keywords": ["writing", "concise", "documentation"]
+    },
+    {
+      "name": "teiso",
+      "description": "以文件驅動開發的 skill 集：專案文件是實作的依據，主分支上的文件永遠等於實作",
+      "version": "0.3.0",
+      "source": {
+        "source": "github",
+        "repo": "puckwang/teiso"
+      },
+      "license": "Apache-2.0",
+      "keywords": ["documentation", "docs-driven", "workflow"]
     }
   ]
 }
