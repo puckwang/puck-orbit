@@ -10,7 +10,7 @@ Puck Wang 的 Agent Skills，以 Claude Code plugin marketplace 的形式發布�
 
 ```text
 /plugin marketplace add puckwang/puck-orbit
-/plugin install diagram-first@puck-orbit
+/plugin install figdoc@puck-orbit
 /plugin install concise@puck-orbit
 ```
 
@@ -18,10 +18,17 @@ Puck Wang 的 Agent Skills，以 Claude Code plugin marketplace 的形式發布�
 
 | Plugin | 版本 | 說明 | Repo |
 |---|---|---|---|
-| `diagram-first` | 1.4.0 | 文不如圖：說明流程、架構時主動附上 ASCII 或 Mermaid(ELK)圖 | [puckwang/diagram-first-skill](https://github.com/puckwang/diagram-first-skill) |
-| `concise` | 0.1.0 | 寫得簡單扼要：結論先行、一句一事、刪贅字，但不刪條件、例外與風險 | [plugins/concise](plugins/concise) |
+| `figdoc` | 1.5.0 | 文不如圖：說明流程、架構時主動附上 ASCII 或 Mermaid(ELK)圖 | [puckwang/figdoc-skill](https://github.com/puckwang/figdoc-skill) |
+| `concise` | 0.1.1 | 寫得簡單扼要：結論先行、一句一事、刪贅字，但不刪條件、例外與風險 | [plugins/concise](plugins/concise) |
 
-plugin 放在獨立的 repo 並跟著該 repo 的預設分支更新，或放在本 repo 的 `plugins/`。plugin 升版(`plugin.json` 的 version)後，執行 `/plugin update` 即可取得新版本。放在獨立 repo 的 plugin，詳細說明、其他安裝方式與已知限制請見該 repo 的 README。
+plugin 依下表決定放在哪裡：
+
+| 條件 | 位置 |
+|---|---|
+| 只有 `SKILL.md` 或少量文件，沒有建置、CI 與獨立 Release | 本 repo 的 `plugins/<名稱>/` |
+| 有原始碼、建置、CI 或獨立 Release，或授權不是 Apache-2.0 | 獨立 repo，在 `marketplace.json` 以 `github` 來源列出 |
+
+獨立 repo 的 plugin 跟著該 repo 的預設分支更新，詳細說明、其他安裝方式與已知限制見該 repo 的 README。plugin 升版 (`plugin.json` 的 version) 後，執行 `/plugin update` 取得新版本。
 
 ## 授權
 
