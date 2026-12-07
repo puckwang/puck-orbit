@@ -20,7 +20,7 @@
     {
       "name": "concise",
       "description": "寫得簡單扼要：結論先行、一句一事、刪贅字，但不刪條件、例外與風險",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "source": "./plugins/concise",
       "license": "Apache-2.0",
       "keywords": ["writing", "concise", "documentation"]

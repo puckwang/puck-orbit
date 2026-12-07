@@ -20,7 +20,7 @@ Puck Wang 的 Agent Skills，以 Claude Code plugin marketplace 的形式發布�
 | Plugin | 版本 | 說明 | Repo |
 |---|---|---|---|
 | `figdoc` | 1.5.0 | 文不如圖：說明流程、架構時主動附上 ASCII 或 Mermaid(ELK)圖 | [puckwang/figdoc-skill](https://github.com/puckwang/figdoc-skill) |
-| `concise` | 0.1.1 | 寫得簡單扼要：結論先行、一句一事、刪贅字，但不刪條件、例外與風險 | [plugins/concise](plugins/concise) |
+| `concise` | 0.2.0 | 寫得簡單扼要：結論先行、一句一事、刪贅字，但不刪條件、例外與風險 | [plugins/concise](plugins/concise) |
 | `teiso` | 0.3.0 | 以文件驅動開發的 skill 集：專案文件是實作的依據，主分支上的文件永遠等於實作 | [puckwang/teiso](https://github.com/puckwang/teiso) |
 
 plugin 依下表決定放在哪裡：
@@ -31,6 +31,8 @@ plugin 依下表決定放在哪裡：
 | 有原始碼、建置、CI 或獨立 Release，或授權不是 Apache-2.0 | 獨立 repo，在 `marketplace.json` 以 `github` 來源列出 |
 
 獨立 repo 的 plugin 跟著該 repo 的預設分支更新，詳細說明、其他安裝方式與已知限制見該 repo 的 README。plugin 升版 (`plugin.json` 的 version) 後，執行 `/plugin update` 取得新版本。
+
+變更紀錄以 plugin 為單位：本 repo 的 plugin 記在 `plugins/<名稱>/CHANGELOG.md`，獨立 repo 的記在該 repo。
 
 ## 授權
 
