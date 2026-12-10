@@ -21,7 +21,7 @@ A Claude Code plugin marketplace for Puck Wang's agent skills.
 |---|---|---|---|
 | `figdoc` | 1.5.0 | A picture is worth a thousand words: when explaining flows or architectures, the agent attaches an ASCII or Mermaid (ELK) diagram on its own | [puckwang/figdoc-skill](https://github.com/puckwang/figdoc-skill) |
 | `concise` | 0.2.0 | Write to the point: conclusion first, one idea per sentence, cut filler, but keep conditions, exceptions and risks | [plugins/concise](plugins/concise) |
-| `teiso` | 0.4.0 | Docs-driven development: the project docs drive the implementation, and on the main branch they always match it | [puckwang/teiso](https://github.com/puckwang/teiso) |
+| `teiso` | 0.5.0 | Docs-driven development: the project docs drive the implementation, and on the main branch they always match it | [puckwang/teiso](https://github.com/puckwang/teiso) |
 
 Where a plugin lives:
 
