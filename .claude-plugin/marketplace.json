@@ -26,6 +26,14 @@
       "keywords": ["writing", "concise", "documentation"]
     },
     {
+      "name": "ui-design-rules",
+      "description": "讓使用者不用停下來想就會用的 UI：22 條設計規則與六步檢查流程，適用任何專案",
+      "version": "0.1.0",
+      "source": "./plugins/ui-design-rules",
+      "license": "Apache-2.0",
+      "keywords": ["ui", "design", "usability"]
+    },
+    {
       "name": "teiso",
       "description": "以文件驅動開發的 skill 集：專案文件是實作的依據，主分支上的文件永遠等於實作",
       "version": "0.5.0",

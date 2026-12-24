@@ -12,6 +12,7 @@ A Claude Code plugin marketplace for Puck Wang's agent skills.
 /plugin marketplace add puckwang/puck-orbit
 /plugin install figdoc@puck-orbit
 /plugin install concise@puck-orbit
+/plugin install ui-design-rules@puck-orbit
 /plugin install teiso@puck-orbit
 ```
 
@@ -21,6 +22,7 @@ A Claude Code plugin marketplace for Puck Wang's agent skills.
 |---|---|---|---|
 | `figdoc` | 1.5.0 | A picture is worth a thousand words: when explaining flows or architectures, the agent attaches an ASCII or Mermaid (ELK) diagram on its own | [puckwang/figdoc-skill](https://github.com/puckwang/figdoc-skill) |
 | `concise` | 0.3.0 | Write to the point: conclusion first, one idea per sentence, cut filler, but keep conditions, exceptions and risks | [plugins/concise](plugins/concise) |
+| `ui-design-rules` | 0.1.0 | UI that people can use without stopping to think: 22 design rules and a six-step review process, for any project | [plugins/ui-design-rules](plugins/ui-design-rules) |
 | `teiso` | 0.5.0 | Docs-driven development: the project docs drive the implementation, and on the main branch they always match it | [puckwang/teiso](https://github.com/puckwang/teiso) |
 
 Where a plugin lives:
