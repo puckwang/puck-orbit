@@ -1,0 +1,12 @@
+{
+  "name": "ui-design-rules",
+  "version": "0.1.0",
+  "description": "讓使用者不用停下來想就會用的 UI：22 條設計規則與六步檢查流程，適用任何專案",
+  "author": {
+    "name": "Puck Wang",
+    "url": "https://github.com/puckwang"
+  },
+  "repository": "https://github.com/puckwang/puck-orbit",
+  "license": "Apache-2.0",
+  "keywords": ["ui", "design", "usability"]
+}
