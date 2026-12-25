@@ -20,10 +20,10 @@ Puck Wang 的 Agent Skills，以 Claude Code plugin marketplace 的形式發布�
 
 | Plugin | 版本 | 說明 | Repo |
 |---|---|---|---|
-| `figdoc` | 1.5.0 | 文不如圖：說明流程、架構時主動附上 ASCII 或 Mermaid(ELK)圖 | [puckwang/figdoc-skill](https://github.com/puckwang/figdoc-skill) |
+| `figdoc` | 1.6.0 | 文不如圖：說明流程、架構時主動附圖；報告、提案輸出成有圖有文的 HTML 頁面 | [puckwang/figdoc-skill](https://github.com/puckwang/figdoc-skill) |
 | `concise` | 0.3.0 | 寫得簡單扼要：結論先行、一句一事、刪贅字，但不刪條件、例外與風險 | [plugins/concise](plugins/concise) |
 | `ui-design-rules` | 0.1.0 | 讓使用者不用停下來想就會用的 UI：22 條設計規則與六步檢查流程，適用任何專案 | [plugins/ui-design-rules](plugins/ui-design-rules) |
-| `teiso` | 0.5.0 | 以文件驅動開發的 skill 集：專案文件是實作的依據，主分支上的文件永遠等於實作 | [puckwang/teiso](https://github.com/puckwang/teiso) |
+| `teiso` | 0.6.0 | 以文件驅動開發的 skill 集：專案文件是實作的依據，主分支上的文件永遠等於實作 | [puckwang/teiso](https://github.com/puckwang/teiso) |
 
 plugin 依下表決定放在哪裡：
 
