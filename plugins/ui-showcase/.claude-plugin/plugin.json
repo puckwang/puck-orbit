@@ -1,0 +1,12 @@
+{
+  "name": "ui-showcase",
+  "version": "0.1.0",
+  "description": "把畫面拍成一眼能選、能確認的展示圖：多案對照、改前改後、各種情況，附截圖與拼圖腳本",
+  "author": {
+    "name": "Puck Wang",
+    "url": "https://github.com/puckwang"
+  },
+  "repository": "https://github.com/puckwang/puck-orbit",
+  "license": "Apache-2.0",
+  "keywords": ["ui", "screenshot", "mockup", "before-after"]
+}
