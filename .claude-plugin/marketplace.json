@@ -34,6 +34,14 @@
       "keywords": ["ui", "design", "usability"]
     },
     {
+      "name": "ui-showcase",
+      "description": "把畫面拍成一眼能選、能確認的展示圖：多案對照、改前改後、各種情況，附截圖與拼圖腳本",
+      "version": "0.1.0",
+      "source": "./plugins/ui-showcase",
+      "license": "Apache-2.0",
+      "keywords": ["ui", "screenshot", "mockup", "before-after"]
+    },
+    {
       "name": "teiso",
       "description": "以文件驅動開發的 skill 集：專案文件是實作的依據，主分支上的文件永遠等於實作",
       "version": "0.7.0",
